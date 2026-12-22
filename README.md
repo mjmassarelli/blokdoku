@@ -10,7 +10,7 @@ Requires Node.js 20 or later. There is nothing to install.
 npm start
 ```
 
-Then open <http://localhost:3000>. Set `PORT` to use a different port.
+Then open <http://localhost:4000>. Set `PORT` to use a different port.
 
 ## Rules
 
