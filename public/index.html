@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Blokdoku</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Blokdoku</h1>
+        <button id="new-game" type="button">New game</button>
+      </header>
+      <dl class="scores">
+        <div><dt>Score</dt><dd id="score">0</dd></div>
+        <div><dt>Best</dt><dd id="best">0</dd></div>
+      </dl>
+      <div id="board" role="img" aria-label="9 by 9 board"></div>
+      <div id="tray" role="group" aria-label="Pieces to place"></div>
+      <p id="status" role="status"></p>
+      <details>
+        <summary>How to play</summary>
+        <p>
+          Drag all three pieces onto the board to get three more. Fill a row, a
+          column or a 3×3 box to clear it. Pieces can't be rotated, and the game
+          ends when none of the remaining pieces fit.
+        </p>
+        <p>
+          You score 1 point per square placed and 18 per group cleared. Clearing
+          several groups in one move multiplies the bonus by the number of groups.
+        </p>
+        <p>
+          Keyboard: <kbd>1</kbd>–<kbd>3</kbd> to pick a piece, arrow keys to move
+          it, <kbd>Enter</kbd> to place it, <kbd>Esc</kbd> to put it back.
+        </p>
+      </details>
+    </main>
+    <dialog id="game-over" aria-labelledby="game-over-title">
+      <h2 id="game-over-title">No moves left</h2>
+      <p id="final-score"></p>
+      <button id="play-again" type="button" autofocus>Play again</button>
+    </dialog>
+  </body>
+</html>
